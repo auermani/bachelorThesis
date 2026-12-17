@@ -1,0 +1,6 @@
+# Generated figures
+*.fig
+*.png
+
+# macOS
+.DS_Store
